@@ -32,18 +32,18 @@ public class SolicitudTransporte {
     private Long idSolicitud;
 
     @NotNull
-    @Column(name = "id_pedido")              // referencia lógica -> Pedidos
+    @Column(name = "id_pedido")              
     private Long idPedido;
 
     @NotNull
-    @Column(name = "id_usuario_solicitante") // referencia lógica -> Usuarios
+    @Column(name = "id_usuario_solicitante") 
     private Long idUsuarioSolicitante;
 
     @NotNull
     @Column(name = "rol_solicitante")
     private RolSolicitante rolSolicitante;
 
-    @Column(name = "id_usuario_transportador")                 // referencia lógica, null al inicio
+    @Column(name = "id_usuario_transportador")                 
     private Long idUsuarioTransportador;
 
     @NotBlank
@@ -97,7 +97,7 @@ private BigDecimal longitudDestino;
     @Column(name = "costo_envio_calculado")
     private BigDecimal costoEnvioCalculado;
 
-    @Column(name = "id_config")                                // FK interna -> Tarifa_Configuracion
+    @Column(name = "id_config")                                
     private Long idConfig;
 
     @NotNull

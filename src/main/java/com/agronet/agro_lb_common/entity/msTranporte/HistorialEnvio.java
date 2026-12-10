@@ -36,7 +36,7 @@ public class HistorialEnvio {
     @Column(name = "estado_nuevo")
     private EstadoEnvio estadoNuevo;
 
-    @Column(name = "id_usuario_cambio")                        // referencia lógica, null si lo hizo el sistema
+    @Column(name = "id_usuario_cambio")                        
     private Long idUsuarioCambio;
 
     @CreationTimestamp

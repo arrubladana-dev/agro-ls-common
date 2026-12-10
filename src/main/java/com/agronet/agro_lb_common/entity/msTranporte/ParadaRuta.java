@@ -25,11 +25,11 @@ public class ParadaRuta {
     private Long idParada;
 
     @NotNull
-    @Column(name = "id_ruta", nullable = false)                // FK interna
+    @Column(name = "id_ruta", nullable = false)                
     private Long idRuta;
 
     @NotNull
-    @Column(name = "id_solicitud", nullable = false)           // FK interna
+    @Column(name = "id_solicitud", nullable = false)          
     private Long idSolicitud;
 
     @NotNull

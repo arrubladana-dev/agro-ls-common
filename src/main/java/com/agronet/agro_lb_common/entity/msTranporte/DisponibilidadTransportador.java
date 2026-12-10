@@ -16,8 +16,8 @@ import lombok.Data;
 @Table(name = "disponibilidad_Transportador")
 public class DisponibilidadTransportador {
     
-    @Id                                                        // el id es el del usuario, no es autoincremental
-    @Column(name = "id_usuario_transportador")                 // referencia lógica -> Usuarios
+    @Id                                                        
+    @Column(name = "id_usuario_transportador")                 
     private Long idUsuarioTransportador;
 
     @Column(name = "disponible", nullable = false)
