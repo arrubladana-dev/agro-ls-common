@@ -3,6 +3,9 @@ package com.agronet.agro_lb_common.dto;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import lombok.Data;
+
+@Data
 public class HttpGlobalResponseDTO<T> {
 
     private LocalDateTime timestamp;
